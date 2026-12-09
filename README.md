@@ -1,6 +1,6 @@
 ## 🚀 Deployment
 
-This project is automatically deployed and hosted on **Netlify** strictly for educational and portfolio demonstration purposes, it was made while taking the Fullstack Developer Path course on Scrimba:
+This project is automatically deployed and hosted on **Netlify** for educational and portfolio demonstration purposes, it was made while taking the Fullstack Developer Path course on Scrimba:
 
 **Live Demo**: https://musical-bubblegum-95e988.netlify.app/
 
